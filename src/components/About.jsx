@@ -14,10 +14,13 @@ function About() {
           <div className="col-md-5 mb-4 mb-md-0">
             <div className="about-card text-center p-4">
               <i className="bi bi-code-slash about-icon"></i>
+
               <h3 className="mt-3">MERN Stack Developer</h3>
+
               <p>
-                Passionate about building modern, responsive, and
-                interactive full-stack web applications.
+                Focused on developing scalable web applications,
+                building efficient backend systems, and creating
+                seamless frontend experiences.
               </p>
             </div>
           </div>
@@ -28,22 +31,24 @@ function About() {
             </h3>
 
             <p>
-              I am a passionate MERN Stack Developer interested in
-              building responsive, user-friendly, and interactive
-              full-stack web applications.
+              I'm a Full Stack Developer and MCA graduate with a focus
+              on developing web applications using the MERN stack.
+              I enjoy transforming ideas into practical solutions
+              through clean code, thoughtful design, and efficient development.
             </p>
 
             <p>
-              I work with MongoDB, Express.js, React.js, and Node.js,
-              along with HTML, CSS, JavaScript, and Bootstrap.
-              I enjoy developing both frontend and backend
-              functionality, working with REST APIs, and managing
-              databases to create complete web applications.
+              My technical experience includes React.js, Node.js,
+              Express.js, and MongoDB, along with JavaScript,
+              Bootstrap, Tailwind CSS, and REST API integration.
+              I enjoy working across the development lifecycle,
+              from building responsive interfaces to implementing
+              backend functionality and database operations.
             </p>
 
             <p>
               My goal is to continuously improve my full-stack
-              development skills, explore modern technologies,
+              development skills  through hands-on projects, explore modern technologies,
               solve real-world problems, and build meaningful
               applications that deliver great user experiences.
             </p>
@@ -55,17 +60,17 @@ function About() {
               </div>
 
               <div className="col-6 mb-3">
+                <strong className="text-info">Qualification:</strong>
+                <p>MCA Graduate</p>
+              </div>
+
+              <div className="col-6">
                 <strong className="text-info">Role:</strong>
                 <p>MERN Stack Developer</p>
               </div>
 
               <div className="col-6">
-                <strong className="text-info">Technology:</strong>
-                <p>HTML,css,javascript,react,Bootstrap,tailwind css,Node.js,Express.js,mongoDB</p>
-              </div>
-
-              <div className="col-6">
-                <strong className="text-info">Focus:</strong>
+                <strong className="text-info">Specialization:</strong>
                 <p>Full Stack Development</p>
               </div>
             </div>

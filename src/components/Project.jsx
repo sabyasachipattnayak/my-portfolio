@@ -2,22 +2,6 @@ function Project() {
   const projects = [
     {
       id: 1,
-      title: "My-Mart",
-      description:
-        "A shopping application featuring product listings, product details, and navigation using React Router.",
-      technologies: ["React.js", "React Router", "Bootstrap", "API"],
-      icon: "bi-cart3",
-    },
-    {
-      id: 2,
-      title: "Expense Tracker",
-      description:
-        "An expense management application that allows users to add, view, delete, and calculate their expenses.",
-      technologies: ["React.js", "JavaScript", "Bootstrap"],
-      icon: "bi-wallet2",
-    },
-    {
-      id: 3,
       title: "TimePass - Social Media App",
       description:
         "A full-stack social media application inspired by Instagram, where users can register, log in, create posts, like and comment on posts, follow/unfollow users, manage profiles, and search for users.",
@@ -31,6 +15,22 @@ function Project() {
         "Bootstrap",
       ],
       icon: "bi-instagram",
+    },
+    {
+      id: 2,
+      title: "My-Mart",
+      description:
+        "A shopping application featuring product listings, product details, and navigation using React Router.",
+      technologies: ["React.js", "React Router", "Bootstrap", "API"],
+      icon: "bi-cart3",
+    },
+    {
+      id: 3,
+      title: "Expense Tracker",
+      description:
+        "An expense management application that allows users to add, view, delete, and calculate their expenses.",
+      technologies: ["React.js", "JavaScript", "Bootstrap"],
+      icon: "bi-wallet2",
     },
     {
       id: 4,
